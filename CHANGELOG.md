@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Removed
 - Remove obsolete guards and fallbacks.
 
+### Fixed
+- Backup: Format selected item counts with locale-aware number separators.
+
 ## [5.4.5] - 2026-12-28
 ### Changed
 - Internal updates.
